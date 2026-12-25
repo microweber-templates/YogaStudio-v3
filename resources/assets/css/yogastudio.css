@@ -2,7 +2,7 @@
    Yoga Studio - identity CSS (standalone Base-child).
    Every rule is scoped under body.YogaStudio so it only paints this template.
    Ported/distilled from the legacy Yoga Studio (Big-based) assets/css/custom.css
-   + main.css identity: Jost typography, coral #ff4551 accents, pill buttons.
+   + main.css identity: Jost typography, coral #f4a261 accents, pill buttons.
    Palette + font tokens live in design-styles/design-vars.css.
    ============================================================================= */
 
@@ -29,31 +29,31 @@ body.YogaStudio .btn:not(.btn-link) {
 
 body.YogaStudio .btn.btn-primary,
 body.YogaStudio .btn:not(.btn-secondary):not(.btn-outline):not(.btn-link) {
-    background-color: var(--mw-btn-background-color, #ff4551);
-    border-color: var(--mw-btn-border-color, #ff4551);
+    background-color: var(--mw-btn-background-color, #f4a261);
+    border-color: var(--mw-btn-border-color, #f4a261);
     color: var(--mw-btn-text-color, #ffffff);
 }
 
 body.YogaStudio .btn.btn-primary:hover,
 body.YogaStudio .btn.btn-primary:focus,
 body.YogaStudio .btn.btn-primary:active {
-    background-color: var(--mw-btn-background-hover-color, #f92835);
-    border-color: var(--mw-btn-background-hover-color, #f92835);
+    background-color: var(--mw-btn-background-hover-color, #e76f51);
+    border-color: var(--mw-btn-background-hover-color, #e76f51);
     color: var(--mw-btn-text-hover-color, #ffffff);
 }
 
 /* Links + icon accents */
 body.YogaStudio a {
-    color: var(--mw-link-color, #ff4551);
+    color: var(--mw-link-color, #f4a261);
 }
 
 body.YogaStudio a:hover,
 body.YogaStudio a:active {
-    color: var(--mw-link-hover-color, #f83441);
+    color: var(--mw-link-hover-color, #e76f51);
 }
 
 body.YogaStudio a i:before {
-    color: var(--mw-primary-color, #ff4551);
+    color: var(--mw-primary-color, #f4a261);
 }
 
 /* Sticky navigation helper (kept from the legacy header markup) */

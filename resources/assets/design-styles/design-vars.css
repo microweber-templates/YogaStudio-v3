@@ -8,37 +8,37 @@
    AFTER Base's default design-vars.css (so this template's identity wins) and
    BEFORE the saved colour scheme + live_edit.css (so user/Live-Edit edits win).
 
-   Identity: Jost sans-serif, coral/salmon primary #ff4551, pill buttons.
+   Identity: Jost sans-serif, coral/salmon primary #f4a261, pill buttons.
    ============================================================================= */
 :root {
     --mw-font-family-sans-serif: Jost, sans-serif;
 
-    --mw-primary-color: #ff4551;
-    --mw-link-color: #ff4551;
-    --mw-link-hover-color: #f83441;
+    --mw-primary-color: #f4a261;
+    --mw-link-color: #f4a261;
+    --mw-link-hover-color: #e76f51;
 
     --mw-header-background-color: #ffffff;
-    --mw-header-link-color: #ff4551;
-    --mw-header-link-hover-color: #f83441;
+    --mw-header-link-color: #f4a261;
+    --mw-header-link-hover-color: #e76f51;
 
-    --mw-top-header-primary-color: #ff4551;
-    --mw-top-header-link-color: #ff4551;
-    --mw-top-header-button-background-color: #ff4551;
-    --mw-top-header-button-background-hover-color: #f83441;
+    --mw-top-header-primary-color: #f4a261;
+    --mw-top-header-link-color: #f4a261;
+    --mw-top-header-button-background-color: #f4a261;
+    --mw-top-header-button-background-hover-color: #e76f51;
 
-    --mw-footer-primary-color: #ff4551;
+    --mw-footer-primary-color: #f4a261;
     --mw-footer-link-color: #212529;
-    --mw-footer-button-background-color: #ff4551;
-    --mw-footer-button-background-hover-color: #f93c49;
+    --mw-footer-button-background-color: #f4a261;
+    --mw-footer-button-background-hover-color: #e76f51;
 
     --mw-btn-border-radius: 33px;
     --mw-btn-border-size: 2px;
     --mw-btn-border-style: solid;
     --mw-btn-padding-block: 15px;
     --mw-btn-padding-inline: 24px;
-    --mw-btn-background-color: #ff4551;
-    --mw-btn-background-hover-color: #f92835;
-    --mw-btn-border-color: #ff4551;
+    --mw-btn-background-color: #f4a261;
+    --mw-btn-background-hover-color: #e76f51;
+    --mw-btn-border-color: #f4a261;
     --mw-btn-text-color: #ffffff;
     --mw-btn-text-hover-color: #ffffff;
 
@@ -46,7 +46,7 @@
     --mw-btn-secondary-background-hover-color: #000000;
     --mw-btn-secondary-border-color: #ff5e00;
 
-    --mw-btn-outline-background-hover-color: #ff4551;
-    --mw-btn-outline-text-color: #ff4551;
-    --mw-btn-outline-border-color: #ff4551;
+    --mw-btn-outline-background-hover-color: #f4a261;
+    --mw-btn-outline-text-color: #f4a261;
+    --mw-btn-outline-border-color: #f4a261;
 }
